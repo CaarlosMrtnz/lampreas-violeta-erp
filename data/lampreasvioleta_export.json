@@ -1,0 +1,101 @@
+{
+  "clientes" : [ {
+    "id" : 1,
+    "nombre" : "Carlos",
+    "email" : "x@mail.es",
+    "detalle" : null,
+    "pedidos" : [ ]
+  }, {
+    "id" : 2,
+    "nombre" : "María",
+    "email" : "x@mail.com",
+    "detalle" : null,
+    "pedidos" : [ ]
+  }, {
+    "id" : 3,
+    "nombre" : "Paco",
+    "email" : "@mail.com",
+    "detalle" : null,
+    "pedidos" : [ ]
+  } ],
+  "detallesCliente" : [ {
+    "id" : 1,
+    "direccion" : "España",
+    "telefono" : "000",
+    "notas" : "Prueba"
+  }, {
+    "id" : 2,
+    "direccion" : "España",
+    "telefono" : "001",
+    "notas" : ""
+  }, {
+    "id" : 3,
+    "direccion" : "",
+    "telefono" : null,
+    "notas" : "Prueba"
+  } ],
+  "productos" : [ {
+    "id" : 1,
+    "nombre" : "T-shirt",
+    "precio" : 14.99,
+    "activo" : true
+  }, {
+    "id" : 2,
+    "nombre" : "Bag",
+    "precio" : 24.99,
+    "activo" : true
+  }, {
+    "id" : 3,
+    "nombre" : "lantern",
+    "precio" : 9.99,
+    "activo" : true
+  } ],
+  "pedidos" : [ {
+    "id" : 1,
+    "clienteId" : 1,
+    "fecha" : "2026-01-18",
+    "lineas" : [ ]
+  }, {
+    "id" : 2,
+    "clienteId" : 3,
+    "fecha" : "2021-01-18",
+    "lineas" : [ ]
+  } ],
+  "detallesPedido" : [ {
+    "pedidoId" : 1,
+    "productoId" : 1,
+    "precioUnit" : 14.99,
+    "cantidad" : 1,
+    "importe" : 14.99
+  }, {
+    "pedidoId" : 1,
+    "productoId" : 2,
+    "precioUnit" : 14.99,
+    "cantidad" : 1,
+    "importe" : 14.99
+  }, {
+    "pedidoId" : 2,
+    "productoId" : 1,
+    "precioUnit" : 14.99,
+    "cantidad" : 1,
+    "importe" : 14.99
+  } ],
+  "repartidor" : [ {
+    "id" : 6,
+    "nombre" : "Carlos",
+    "tlf" : "000",
+    "vehiculo" : "Moto"
+  }, {
+    "id" : 7,
+    "nombre" : "Paco",
+    "tlf" : "000",
+    "vehiculo" : "Tractor"
+  } ],
+  "comercial" : [ {
+    "id" : 1,
+    "nombre" : "Carlos",
+    "zona" : "Madrid",
+    "ventas" : 32,
+    "tlf" : "000"
+  } ]
+}

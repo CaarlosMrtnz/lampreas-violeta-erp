@@ -1,0 +1,87 @@
+/* FUENTE Y BASE */
+.root {
+    -fx-font-family: 'Segoe UI', 'Helvetica', sans-serif;
+    -fx-font-size: 14px;
+    -fx-base: #f4f4f4;
+    -fx-background-color: #fcfcfc;
+}
+
+/* TABS (PESTAÑAS) */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+}
+.tab {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 5 5 0 0;
+    -fx-padding: 8 15;
+}
+.tab:selected {
+    -fx-background-color: #1565c0; /* Azul fuerte seleccionado */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.tab-label {
+    -fx-text-fill: #333;
+}
+.tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+/* BOTONES GENERALES */
+.button {
+    -fx-background-color: #1976d2; /* Azul estándar */
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+.button:hover {
+    -fx-background-color: #42a5f5; /* Azul más claro al pasar el ratón */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+.button:pressed {
+    -fx-background-color: #0d47a1; /* Azul marino al pulsar */
+}
+
+/* BOTONES DE PELIGRO (Borrar)
+.button-danger {
+    -fx-background-color: #d32f2f;
+}
+.button-danger:hover {
+    -fx-background-color: #ef5350;
+}
+
+/* TABLAS */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-table-cell-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+.table-view .column-header-background {
+    -fx-background-color: #0d47a1; /* Azul marino para la cabecera */
+    -fx-background-radius: 4 4 0 0;
+}
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.table-row-cell:odd {
+    -fx-background-color: #e3f2fd; /* Azul muy pálido para filas alternas */
+}
+.table-row-cell:selected {
+    -fx-background-color: #2196f3; /* Azul brillante selección */
+    -fx-text-fill: white;
+}
+
+/* CAMPOS DE TEXTO */
+.text-field, .date-picker, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #bdbdbd;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 5;
+}
+.text-field:focused {
+    -fx-border-color: #1976d2; /* Borde azul al escribir */
+}
